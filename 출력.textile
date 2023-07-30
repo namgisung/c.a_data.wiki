@@ -12,7 +12,9 @@ println()과 기능은 비슷하나 println()는 실행 후 줄바꿈을 하지�
 print()는 실행 후 줄바꿈을 하지 않는다.
 
 **(3) System.out.printf();
-ex) System.out.printf(“출력%d”,a);
+``` java
+System.out.printf(“출력%d”,a);
+```
 형식화된 출력이고 앞에 출력하려고 하는 문자와 변수를 입력하고 뒤에 변수들을 입력한다.
 println은 출력하면 줄바꿈을 하지만 printf는 줄바꿈을 하지 않는다.
 
