@@ -22,3 +22,8 @@
     * [배열의 출력](https://github.com/namgisung/c.a_data/wiki/%EB%B0%B0%EC%97%B4%EC%9D%98-%EC%B6%9C%EB%A0%A5)
     * [배열의 복사](https://github.com/namgisung/c.a_data/wiki/%EB%B0%B0%EC%97%B4%EC%9D%98-%EB%B3%B5%EC%82%AC)
   * [split함수](https://github.com/namgisung/c.a_data/wiki/split함수)
+  * [백준 문제](https://github.com/namgisung/c.a_data/wiki/%EB%B0%B1%EC%A4%80-%EB%AC%B8%EC%A0%9C)
+    * [입출력\연산](https://github.com/namgisung/c.a_data/wiki/%EC%9E%85%EC%B6%9C%EB%A0%A5%5C%EC%97%B0%EC%82%B0)
+    * [조건문](https://github.com/namgisung/c.a_data/wiki/%EC%A1%B0%EA%B1%B4%EB%AC%B8)
+    * [반복문](https://github.com/namgisung/c.a_data/wiki/%EB%B0%98%EB%B3%B5%EB%AC%B8)
+    * [배열](https://github.com/namgisung/c.a_data/wiki/%EB%B0%B0%EC%97%B4%EB%AC%B8%EC%A0%9C)
