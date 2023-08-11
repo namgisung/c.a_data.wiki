@@ -21,3 +21,4 @@
     * [배열의 초기화](https://github.com/namgisung/c.a_data/wiki/%EB%B0%B0%EC%97%B4%EC%9D%98-%EC%B4%88%EA%B8%B0%ED%99%94)
     * [배열의 출력](https://github.com/namgisung/c.a_data/wiki/%EB%B0%B0%EC%97%B4%EC%9D%98-%EC%B6%9C%EB%A0%A5)
     * [배열의 복사](https://github.com/namgisung/c.a_data/wiki/%EB%B0%B0%EC%97%B4%EC%9D%98-%EB%B3%B5%EC%82%AC)
+  * [split함수](https://github.com/namgisung/c.a_data/wiki/split함수)
