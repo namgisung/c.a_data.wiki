@@ -5,7 +5,7 @@ if (c == 0) {
   system.out.println(c);
 }
 else if (c == 1) {
-  systme.out.println("2")
+  systme.out.println("2");
   }
 else {
   system.out.println("3");
