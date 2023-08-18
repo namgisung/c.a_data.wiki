@@ -34,9 +34,9 @@ split 구조는 다음과 같다
 ex)
 ```java
 String str1 = "(int i=0;i<=10;i++)";
-str1_1 = str1.split(";")[0]; //(int i=0
-str1_2 = str1.split(";")[1]; //i<=10
-str1_3 = str1.split(";")[2]; //i++)
+String str1_1 = str1.split(";")[0]; //(int i=0
+String str1_2 = str1.split(";")[1]; //i<=10
+String str1_3 = str1.split(";")[2]; //i++)
 
 System.out.println(str1_1);
 System.out.println(str1_2);
