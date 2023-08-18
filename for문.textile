@@ -2,10 +2,12 @@ for문
 for문은 반복 횟수를 알고 있을 때 적합하다. 구조가 조금 복잡하지만 직관적이라 이해하기 쉽다
 ```java
 for (int i=1;i<=;i++;) {
-  System.out.println(“I can do it.”);
+  System.out.println(“yes”);
 }
-위에 예시는 I can do it을 5번 출력한 것이다.
+```
+위에 예시는 yes을 5번 출력한 것이다.
 for문의 구조는 다음과 같다
+```java
 for(초기화;조건식;증감식;) {
   //실행문
 }
